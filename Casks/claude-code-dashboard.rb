@@ -1,6 +1,6 @@
 cask "claude-code-dashboard" do
-  version "2.7.0"
-  sha256 "e40ab8a36c194d92c0a52219dc7f6cef25de668b577eebb6207876c4b6606089"
+  version "2.8.0"
+  sha256 "4a4f63eb1657a6caa64d060f1615d3bff99fdb6c891c298165f0d8293c6dad3b"
 
   url "https://github.com/AnotherSava/claude-code-dashboard/releases/download/v#{version}/Claude.Code.Dashboard_#{version}_aarch64.dmg"
   name "Claude Code Dashboard"
